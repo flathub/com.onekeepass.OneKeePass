@@ -66,8 +66,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/OneKeePass/desktop.git
-        tag: v0.27.0
-        commit: 114bf971a5d8659ff0c0cf702773c521dfa3392d
+        tag: v0.28.0
+        commit: e8d7c89130c945c7ce14cbfd20d36665edb4e67e
       # Vendored crates plus the cargo config that redirects crates.io to them.
       # Generated from onekeepass-proxy/Cargo.lock.
       - linux/proxy-cargo-sources.json
@@ -90,8 +90,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/OneKeePass/desktop.git
-        tag: v0.27.0
-        commit: 114bf971a5d8659ff0c0cf702773c521dfa3392d
+        tag: v0.28.0
+        commit: e8d7c89130c945c7ce14cbfd20d36665edb4e67e
       # Yarn is not included in the Node SDK extension, so provide it as a pinned source.
       - type: archive
         url: https://registry.npmjs.org/yarn/-/yarn-1.22.22.tgz
@@ -134,8 +134,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/OneKeePass/desktop.git
-        tag: v0.27.0
-        commit: 114bf971a5d8659ff0c0cf702773c521dfa3392d
+        tag: v0.28.0
+        commit: e8d7c89130c945c7ce14cbfd20d36665edb4e67e
       # Vendored crates plus the cargo config that redirects crates.io — and the
       # onekeepass-core git dependency — to them. Generated from src-tauri/Cargo.lock.
       - linux/cargo-sources.json
@@ -168,8 +168,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/OneKeePass/desktop.git
-        tag: v0.27.0
-        commit: 114bf971a5d8659ff0c0cf702773c521dfa3392d
+        tag: v0.28.0
+        commit: e8d7c89130c945c7ce14cbfd20d36665edb4e67e
     build-commands:
       # Installs the Tauri resources, desktop entry, metainfo, icons and licence into
       # /app. The layout is Tauri's own and is easy to get subtly wrong, so it lives in
